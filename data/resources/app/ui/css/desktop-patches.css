@@ -45,7 +45,7 @@ button,
 .desktop-tool-button:hover,
 .desktop-tool-button.is-focused,
 .desktop-tool-button:focus-visible {
-  background: #9b171e;
+  background: #003d99;
   border-color: rgba(255,255,255,.82);
   outline: none;
   transform: translateY(-1px);
@@ -118,7 +118,7 @@ button,
 }
 .desktop-cast-close:hover,
 .desktop-cast-close.is-focused {
-  background: #9b171e;
+  background: #003d99;
   border-color: #fff;
 }
 .desktop-cast-status {
@@ -177,7 +177,7 @@ button,
   flex: 0 0 auto;
   padding: 7px 11px;
   color: #fff;
-  background: #9b171e;
+  background: #003d99;
   border-radius: 7px;
   font-size: 12px;
   font-weight: 700;
@@ -251,7 +251,7 @@ button,
 }
 .pc-shortcuts-group-title {
   margin-bottom: 13px;
-  color: #ff777e;
+  color: #4dd2ff;
   font: 800 16px/1.4 "Segoe UI", Arial, sans-serif;
   letter-spacing: 1.4px;
 }
@@ -446,7 +446,7 @@ button,
   z-index: 7600;
   padding: 16px 22px 14px;
   border-radius: 16px;
-  background: linear-gradient(180deg, rgba(16,18,24,0.88), rgba(10,12,16,0.96));
+  background: linear-gradient(180deg, rgba(4,16,46,0.88), rgba(10,12,16,0.96));
   border: 1px solid rgba(255,255,255,0.16);
   box-shadow: 0 18px 50px rgba(0,0,0,0.72);
   backdrop-filter: blur(10px);
@@ -491,7 +491,7 @@ button,
   bottom: 0;
   width: 0;
   border-radius: 999px;
-  background: linear-gradient(90deg, #e50914, #ff4d5a);
+  background: linear-gradient(90deg, #0066ff, #ff4d5a);
   pointer-events: none;
 }
 .dpb-thumb {
@@ -503,7 +503,7 @@ button,
   margin: -10px 0 0 -10px;
   border-radius: 50%;
   background: #ffffff;
-  border: 3px solid #e50914;
+  border: 3px solid #0066ff;
   box-shadow: 0 2px 10px rgba(0,0,0,0.65);
   pointer-events: none;
 }
@@ -585,13 +585,13 @@ button,
   transition: background 0.14s ease, border-color 0.14s ease, transform 0.12s ease;
 }
 .dpb-btn:hover {
-  background: #e50914;
+  background: #0066ff;
   border-color: #ffffff;
   transform: translateY(-1px);
 }
 .dpb-play {
   min-width: 54px;
-  background: #e50914;
+  background: #0066ff;
   border-color: rgba(255,255,255,0.38);
   font-size: 17px;
 }
@@ -599,9 +599,9 @@ button,
   background: rgba(255,255,255,0.14);
 }
 .dpb-quality {
-  background: rgba(229,9,20,0.28);
+  background: rgba(0,102,255,0.28);
   border-color: rgba(255,77,90,0.65);
-  color: #ffd7da;
+  color: #d6f2ff;
 }
 .dpb-quality.is-fixed {
   background: rgba(255,255,255,0.08);
@@ -642,7 +642,7 @@ button,
   min-width: 148px;
   padding: 6px;
   border-radius: 12px;
-  background: rgba(14,16,22,0.97);
+  background: rgba(4,16,46,0.97);
   border: 1px solid rgba(255,255,255,0.2);
   box-shadow: 0 14px 36px rgba(0,0,0,0.75);
 }
@@ -664,12 +664,12 @@ button,
   color: #ffffff;
 }
 .dpb-speed-opt.is-active {
-  background: #e50914;
+  background: #0066ff;
   color: #ffffff;
 }
 .dpb-subs.is-on {
-  background: rgba(229,9,20,0.34);
-  border-color: #ff6b74;
+  background: rgba(0,102,255,0.34);
+  border-color: #33ccff;
   color: #ffffff;
 }
 .dpb-time {
@@ -683,15 +683,15 @@ button,
   align-items: center;
   padding: 6px 12px;
   border-radius: 999px;
-  background: rgba(229,9,20,0.25);
-  border: 1px solid #e50914;
-  color: #ff6b74;
+  background: rgba(0,102,255,0.25);
+  border: 1px solid #0066ff;
+  color: #33ccff;
   font: 800 14px/1 "Segoe UI", Arial, sans-serif;
   letter-spacing: 0.5px;
 }
 .dpb-vol {
   width: 110px;
-  accent-color: #e50914;
+  accent-color: #0066ff;
   cursor: pointer;
 }
 
@@ -704,10 +704,10 @@ button,
   padding: 13px 22px;
   border-radius: 999px;
   border: 1px solid rgba(255,255,255,0.28);
-  background: linear-gradient(135deg, #e50914, #9b0b14);
+  background: linear-gradient(135deg, #0066ff, #9b0b14);
   color: #ffffff;
   font: 800 17px/1.1 "Segoe UI", Arial, sans-serif;
-  box-shadow: 0 12px 32px rgba(229,9,20,0.5);
+  box-shadow: 0 12px 32px rgba(0,102,255,0.5);
   cursor: pointer;
   transition: transform 0.14s ease, filter 0.14s ease;
 }
@@ -740,7 +740,7 @@ button,
   justify-content: space-between;
   gap: 16px;
   padding: 18px 28px;
-  background: rgba(16,18,24,0.98);
+  background: rgba(4,16,46,0.98);
   border-bottom: 1px solid rgba(255,255,255,0.12);
   flex-shrink: 0;
 }
@@ -769,8 +769,8 @@ button,
 }
 .dcat-tab.is-active,
 .dcat-tab:hover {
-  background: #e50914;
-  border-color: #ff6b74;
+  background: #0066ff;
+  border-color: #33ccff;
   color: #ffffff;
 }
 .dcat-controls {
@@ -807,7 +807,7 @@ button,
   cursor: pointer;
 }
 .dcat-close:hover {
-  background: #e50914;
+  background: #0066ff;
 }
 .dcat-body {
   flex: 1;
@@ -833,7 +833,7 @@ button,
 }
 .dcat-card:hover {
   transform: translateY(-4px);
-  border-color: #e50914;
+  border-color: #0066ff;
 }
 .dcat-poster-wrap {
   position: relative;
@@ -898,7 +898,7 @@ button,
   cursor: pointer;
 }
 .dcat-page-btn:hover:not(:disabled) {
-  background: #e50914;
+  background: #0066ff;
   border-color: #ffffff;
 }
 .dcat-page-btn:disabled {
@@ -906,7 +906,7 @@ button,
   cursor: default;
 }
 .dcat-more-btn {
-  background: #e50914;
+  background: #0066ff;
   border-color: rgba(255,255,255,0.35);
 }
 .dcat-page-info {
@@ -972,11 +972,11 @@ button,
   cursor: pointer;
 }
 .dcat-ep-card:hover {
-  background: #e50914;
+  background: #0066ff;
   border-color: #ffffff;
 }
 .dcat-ep-num {
-  color: #ff7a84;
+  color: #4dd2ff;
   font-size: 13px;
   font-weight: 800;
 }
@@ -1057,7 +1057,7 @@ button,
 }
 .pcat-close.is-focused,
 .pcat-close:hover {
-  background: #e50914;
+  background: #0066ff;
   border-color: #ffffff;
 }
 .vod-mode-badge {
@@ -1070,9 +1070,9 @@ button,
   font-weight: 800;
   letter-spacing: 0.5px;
   white-space: nowrap;
-  color: #ffd7a1;
-  background: rgba(224, 168, 78, 0.16);
-  border: 1px solid rgba(224, 168, 78, 0.55);
+  color: #b3ecff;
+  background: rgba(0,191,255, 0.16);
+  border: 1px solid rgba(0,191,255, 0.55);
 }
 .vod-mode-badge.is-on {
   display: inline-block;
@@ -1312,7 +1312,7 @@ button,
 }
 .addons-panel .account-action-btn:hover,
 .addons-panel .account-action-btn.is-focused {
-  background: #e50914 !important;
+  background: #0066ff !important;
   border-color: #ffffff !important;
 }
 
@@ -1349,7 +1349,7 @@ button,
   padding: 0 16px;
   border-radius: 10px;
   border: 1px solid rgba(255, 255, 255, 0.22);
-  background: rgba(8, 11, 16, 0.92);
+  background: rgba(2,8,31, 0.92);
   color: #ffffff;
   font: 500 17px/1.2 "Segoe UI", Arial, sans-serif;
   outline: none;
@@ -1358,8 +1358,8 @@ button,
   -webkit-user-select: text;
 }
 .custom-src-input:focus {
-  border-color: #e50914;
-  box-shadow: 0 0 0 2px rgba(229, 9, 20, 0.35);
+  border-color: #0066ff;
+  box-shadow: 0 0 0 2px rgba(0,102,255, 0.35);
 }
 .custom-src-input.is-url {
   flex: 2 1 420px;
@@ -1369,7 +1369,7 @@ button,
   padding: 0 24px;
   border-radius: 10px;
   border: 1px solid rgba(255, 255, 255, 0.25);
-  background: #e50914;
+  background: #0066ff;
   color: #ffffff;
   font: 700 17px/1 "Segoe UI", Arial, sans-serif;
   cursor: pointer;
@@ -1478,10 +1478,10 @@ body,
 #screen-search,
 #screen-settings,
 .home-page {
-  background-color: #080c14 !important;
+  background-color: #02081f !important;
 }
 .home-sidebar-bg {
-  background: linear-gradient(90deg, #060911 0%, rgba(8, 12, 20, 0.96) 72%, rgba(8, 12, 20, 0) 100%) !important;
+  background: linear-gradient(90deg, #02081f 0%, rgba(2,8,31, 0.96) 72%, rgba(2,8,31, 0) 100%) !important;
 }
 .home-port-credit {
   color: #cbd5e1 !important;
@@ -1495,7 +1495,7 @@ body,
 
 /* Botones del menú lateral */
 .tab-item {
-  background-color: #111827 !important;
+  background-color: #071633 !important;
   border-color: rgba(148, 163, 184, 0.14) !important;
 }
 .tab-item:hover {
@@ -1527,7 +1527,7 @@ body,
 .live-row,
 .pc-row,
 .pcat-tile {
-  background-color: #111827 !important;
+  background-color: #071633 !important;
   border-color: rgba(148, 163, 184, 0.14) !important;
 }
 .live-row.is-selected,
@@ -1554,7 +1554,7 @@ body,
 .detail-season-btn,
 .detail-range,
 .detail-episode {
-  background-color: #111827 !important;
+  background-color: #071633 !important;
   border-color: rgba(148, 163, 184, 0.22) !important;
 }
 .detail-btn.is-focused,
@@ -1574,10 +1574,10 @@ body,
 /* Configuración, Mi cuenta y Gestor de APIs/M3U */
 #screen-settings .settings-panel,
 .settings-panel.addons-panel.is-active {
-  background-color: #080c14 !important;
+  background-color: #02081f !important;
 }
 #screen-settings .settings-sidebar {
-  background-color: #060911 !important;
+  background-color: #02081f !important;
   border-right-color: rgba(148, 163, 184, 0.12) !important;
 }
 #screen-settings .settings-item.is-selected,
@@ -1589,7 +1589,7 @@ body,
   border-color: #38bdf8 !important;
 }
 .custom-src-box {
-  background: linear-gradient(145deg, rgba(17, 24, 39, 0.96), rgba(8, 12, 20, 0.98)) !important;
+  background: linear-gradient(145deg, rgba(7,22,51, 0.96), rgba(2,8,31, 0.98)) !important;
   border-color: rgba(56, 189, 248, 0.24) !important;
 }
 .custom-src-input:focus {
@@ -1665,7 +1665,7 @@ body,
   margin-right: 4px !important;
 }
 #screen-detail .detail-player {
-  background-color: #0b1120 !important;
+  background-color: #030b26 !important;
   background-size: contain !important;
   background-position: center center !important;
   background-repeat: no-repeat !important;
@@ -1675,7 +1675,7 @@ body,
   height: 100% !important;
   object-fit: contain !important;
   object-position: center center !important;
-  background-color: #0b1120 !important;
+  background-color: #030b26 !important;
 }
 
 
@@ -1690,7 +1690,7 @@ body,
   margin-top: 0 !important;
   padding: 22px 24px;
   border-radius: 16px;
-  background: linear-gradient(145deg, rgba(17, 24, 39, 0.96), rgba(8, 12, 20, 0.98));
+  background: linear-gradient(145deg, rgba(7,22,51, 0.96), rgba(2,8,31, 0.98));
   border: 1px solid rgba(56, 189, 248, 0.24);
   max-width: 1180px;
   box-sizing: border-box;
@@ -1805,8 +1805,8 @@ body.perf-low-end *::after {
    11. Pantalla de inicio animada — Mascota Super TV comiendo palomitas
    ============================================================================ */
 #screen-welcome {
-  background: radial-gradient(circle at 50% 42%, #13254a 0%, #0b1326 42%, #080c14 82%) !important;
-  background-image: radial-gradient(circle at 50% 42%, #13254a 0%, #0b1326 42%, #080c14 82%) !important;
+  background: radial-gradient(circle at 50% 42%, #0a2452 0%, #04102e 42%, #02081f 82%) !important;
+  background-image: radial-gradient(circle at 50% 42%, #0a2452 0%, #04102e 42%, #02081f 82%) !important;
 }
 .welcome-mascot {
   position: absolute;

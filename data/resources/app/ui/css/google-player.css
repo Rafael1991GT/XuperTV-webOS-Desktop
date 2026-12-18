@@ -1,6 +1,6 @@
 /* ============================================================================
    GOOGLE PLAYER (SHAKA / YOUTUBE-STYLE VOD UI) — Construido de cero
-   Paleta: #08090d (fondo), #141720 (superficies), #ff4d5e (acento)
+   Paleta: #02081f (fondo), #071633 (superficies), #00c2ff (acento)
    Sin backdrop-filter para 60 FPS fluidos en Electron/Windows.
    ============================================================================ */
 
@@ -68,7 +68,7 @@ body.gp-vod-active .dpb-vod-bar {
   align-items: center;
   gap: 14px;
   padding: 20px 28px 34px;
-  background: linear-gradient(180deg, rgba(8, 9, 13, 0.92) 0%, rgba(8, 9, 13, 0.52) 60%, rgba(8, 9, 13, 0) 100%);
+  background: linear-gradient(180deg, rgba(2,8,31, 0.92) 0%, rgba(2,8,31, 0.52) 60%, rgba(2,8,31, 0) 100%);
   pointer-events: auto;
   transition: opacity 0.2s ease, transform 0.2s ease;
 }
@@ -81,7 +81,7 @@ body.gp-vod-active .dpb-vod-bar {
   padding: 0 16px;
   border-radius: 10px;
   border: 1px solid rgba(255, 255, 255, 0.14);
-  background: #141720;
+  background: #071633;
   color: #f4f6fb;
   font-size: 14px;
   font-weight: 600;
@@ -90,8 +90,8 @@ body.gp-vod-active .dpb-vod-bar {
 }
 
 .gp-back-btn:hover {
-  background: #1f2433;
-  border-color: rgba(255, 77, 94, 0.7);
+  background: #0b2148;
+  border-color: rgba(0,194,255, 0.7);
 }
 
 .gp-title-wrap {
@@ -116,7 +116,7 @@ body.gp-vod-active .dpb-vod-bar {
   flex-shrink: 0;
   padding: 4px 10px;
   border-radius: 999px;
-  background: #ff4d5e;
+  background: #00c2ff;
   color: #fff;
   font-size: 12px;
   font-weight: 700;
@@ -131,7 +131,7 @@ body.gp-vod-active .dpb-vod-bar {
   flex-shrink: 0;
   padding: 4px 10px;
   border-radius: 8px;
-  background: rgba(20, 23, 32, 0.92);
+  background: rgba(7,22,51, 0.92);
   border: 1px solid rgba(255, 255, 255, 0.12);
   color: #b7c0d8;
   font-size: 12px;
@@ -147,8 +147,8 @@ body.gp-vod-active .dpb-vod-bar {
   z-index: 4;
   padding: 10px 20px;
   border-radius: 999px;
-  background: #141720;
-  border: 1px solid #ff4d5e;
+  background: #071633;
+  border: 1px solid #00c2ff;
   color: #fff;
   font-size: 14px;
   font-weight: 600;
@@ -166,7 +166,7 @@ body.gp-vod-active .dpb-vod-bar {
   position: relative;
   z-index: 2;
   padding: 36px 28px 20px;
-  background: linear-gradient(0deg, rgba(8, 9, 13, 0.95) 0%, rgba(8, 9, 13, 0.65) 65%, rgba(8, 9, 13, 0) 100%);
+  background: linear-gradient(0deg, rgba(2,8,31, 0.95) 0%, rgba(2,8,31, 0.65) 65%, rgba(2,8,31, 0) 100%);
   pointer-events: auto;
   transition: opacity 0.2s ease, transform 0.2s ease;
 }
@@ -212,7 +212,7 @@ body.gp-vod-active .dpb-vod-bar {
   bottom: 0;
   width: 0%;
   border-radius: 999px;
-  background: #ff4d5e;
+  background: #00c2ff;
 }
 
 .gp-seek-thumb {
@@ -222,7 +222,7 @@ body.gp-vod-active .dpb-vod-bar {
   width: 15px;
   height: 15px;
   border-radius: 50%;
-  background: #ff4d5e;
+  background: #00c2ff;
   border: 2px solid #fff;
   transform: translate(-50%, -50%) scale(0.85);
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
@@ -241,7 +241,7 @@ body.gp-vod-active .dpb-vod-bar {
   transform: translateX(-50%);
   padding: 4px 9px;
   border-radius: 6px;
-  background: #141720;
+  background: #071633;
   border: 1px solid rgba(255, 255, 255, 0.16);
   color: #fff;
   font-size: 12px;
@@ -280,7 +280,7 @@ body.gp-vod-active .dpb-vod-bar {
   padding: 0 13px;
   border-radius: 10px;
   border: 1px solid rgba(255, 255, 255, 0.12);
-  background: #141720;
+  background: #071633;
   color: #f4f6fb;
   font-size: 14px;
   font-weight: 600;
@@ -290,7 +290,7 @@ body.gp-vod-active .dpb-vod-bar {
 }
 
 .gp-btn:hover {
-  background: #1e2331;
+  background: #0a1f45;
   border-color: rgba(255, 255, 255, 0.25);
 }
 
@@ -299,15 +299,15 @@ body.gp-vod-active .dpb-vod-bar {
 }
 
 .gp-btn-primary {
-  background: #ff4d5e;
-  border-color: #ff4d5e;
+  background: #00c2ff;
+  border-color: #00c2ff;
   color: #fff;
   min-width: 44px;
 }
 
 .gp-btn-primary:hover {
-  background: #ff6271;
-  border-color: #ff6271;
+  background: #33ccff;
+  border-color: #33ccff;
 }
 
 .gp-btn-next {
@@ -334,7 +334,7 @@ body.gp-vod-active .dpb-vod-bar {
 
 .gp-vol-slider {
   width: 96px;
-  accent-color: #ff4d5e;
+  accent-color: #00c2ff;
   cursor: pointer;
 }
 
@@ -348,7 +348,7 @@ body.gp-vod-active .dpb-vod-bar {
 }
 
 .gp-vol-pct.is-boost {
-  color: #ff6b79;
+  color: #33ccff;
 }
 
 .gp-audio-wrap {
@@ -362,7 +362,7 @@ body.gp-vod-active .dpb-vod-bar {
   width: 240px;
   padding: 12px;
   border-radius: 12px;
-  background: #141720;
+  background: #071633;
   border: 1px solid rgba(255, 255, 255, 0.14);
   box-shadow: 0 14px 36px rgba(0, 0, 0, 0.75);
   display: none;
@@ -394,7 +394,7 @@ body.gp-vod-active .dpb-vod-bar {
   padding: 7px 8px;
   border-radius: 8px;
   border: 1px solid rgba(255, 255, 255, 0.1);
-  background: #0d1018;
+  background: #04102e;
   color: #e6ebf7;
   font-size: 12px;
   font-weight: 600;
@@ -404,12 +404,12 @@ body.gp-vod-active .dpb-vod-bar {
 }
 
 .gp-audio-opt:hover {
-  background: #1d2231;
+  background: #0a1e42;
 }
 
 .gp-audio-opt.is-selected {
-  background: #ff4d5e;
-  border-color: #ff4d5e;
+  background: #00c2ff;
+  border-color: #00c2ff;
   color: #fff;
 }
 
@@ -430,7 +430,7 @@ body.gp-vod-active .dpb-vod-bar {
   padding: 9px 11px;
   border-radius: 8px;
   border: 1px solid rgba(255, 255, 255, 0.1);
-  background: #0d1018;
+  background: #04102e;
   color: #e6ebf7;
   font-size: 13px;
   font-weight: 600;
@@ -444,12 +444,12 @@ body.gp-vod-active .dpb-vod-bar {
 }
 
 .gp-qual-opt:hover {
-  background: #1d2231;
+  background: #0a1e42;
 }
 
 .gp-qual-opt.is-selected {
-  background: #ff4d5e;
-  border-color: #ff4d5e;
+  background: #00c2ff;
+  border-color: #00c2ff;
   color: #fff;
 }
 

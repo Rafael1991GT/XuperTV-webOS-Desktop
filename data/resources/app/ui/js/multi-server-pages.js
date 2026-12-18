@@ -421,7 +421,7 @@
       box.innerHTML =
         '<div class="stv-sp-modal-head">' +
           '<div>' +
-            '<div class="stv-sp-modal-title">📺 Ver Super TV en tu Smart TV</div>' +
+            '<div class="stv-sp-modal-title">📺 Ver IPTV Mazate en tu Smart TV</div>' +
             '<div class="stv-sp-modal-sub">Usa la app completa desde el navegador de tu televisor con las flechas y OK del control remoto.</div>' +
           '</div>' +
           '<button type="button" class="stv-sp-close" id="stv-sp-close">✕</button>' +
@@ -853,7 +853,7 @@
       topTvBtn.type = "button";
       topTvBtn.className = "stv-top-tv-btn";
       topTvBtn.textContent = "📺 Ver en mi TV";
-      topTvBtn.title = "Abre Super TV en tu Smart TV y manéjalo con el control remoto";
+      topTvBtn.title = "Abre IPTV Mazate en tu Smart TV y manéjalo con el control remoto";
       topTvBtn.addEventListener("click", function (ev) {
         ev.stopPropagation();
         openModal("tv", bar);

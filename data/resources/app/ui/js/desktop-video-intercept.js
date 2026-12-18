@@ -58,7 +58,7 @@
     el.__xtInDesktopLoad = true;
     var hlsFlag = isHlsUrl(url);
     var titleEl = document.getElementById("vod-infobar-title") || document.querySelector(".live-info-name");
-    var title = (titleEl && titleEl.textContent && titleEl.textContent.trim()) || "XuperTV 3.1.97";
+    var title = (titleEl && titleEl.textContent && titleEl.textContent.trim()) || "IPTV Mazate";
     var liveBar = document.getElementById("player-infobar");
     var isLiveNow = !!(liveBar && liveBar.classList.contains("is-active")) || window.__xtExternalPlayerActive === "iptv";
     window.__xuperDesktopPlayback = {
@@ -139,7 +139,7 @@
         var liveBar = document.getElementById("player-infobar");
         window.__xuperDesktopPlayback = {
           url: str,
-          title: "XuperTV 3.1.97",
+          title: "IPTV Mazate",
           isLive: !!(liveBar && liveBar.classList.contains("is-active")),
           isHls: false,
           updatedAt: Date.now()

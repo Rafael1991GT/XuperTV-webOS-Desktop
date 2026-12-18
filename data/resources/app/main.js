@@ -97,7 +97,7 @@ else {
     saveWindowConfig({ width: bounds.width, height: bounds.height, maximized: false });
   }
   function log() {
-    const line = "[XuperTV-3.1.96-PC] " + Array.from(arguments).map(x => String(x && x.stack || x)).join(" ") + "\n";
+    const line = "[IPTV-Mazate-PC] " + Array.from(arguments).map(x => String(x && x.stack || x)).join(" ") + "\n";
     try { fs.appendFile(logPath, line, "utf8", () => {}); } catch (_) {}
     try { console.log(line.trim()); } catch (_) {}
   }
@@ -158,8 +158,8 @@ else {
       resizable: true,
       maximizable: true,
       show: false,
-      backgroundColor: "#000000",
-      title: "Super TV para Windows",
+      backgroundColor: "#02081f",
+      title: "IPTV Mazate para Windows",
       autoHideMenuBar: true,
       icon: nativeImage.createEmpty(),
       webPreferences: {
@@ -466,7 +466,7 @@ else {
       ipcMain.handle("xuper:external-player:open", (event, payload) => {
         if (!mainWindow || event.sender !== mainWindow.webContents) throw new Error("No autorizado");
         const url = String(payload && payload.url || "").trim();
-        const title = String(payload && payload.title || "Super TV").trim().slice(0, 140);
+        const title = String(payload && payload.title || "IPTV Mazate").trim().slice(0, 140);
         if (!/^https?:\/\//i.test(url)) return { ok: false, error: "URL de stream no válida." };
         const info = externalPlayerCache || (externalPlayerCache = detectExternalPlayer());
         if (!info.available || !info.path) {
@@ -504,7 +504,7 @@ else {
       log("startup", err);
       await dialog.showMessageBox({
         type: "error",
-        title: "XuperTV 3.1.96 no pudo iniciar",
+        title: "IPTV Mazate no pudo iniciar",
         message: err.message || String(err),
         detail: "Comprueba que el puerto 8915 no esté ocupado. Log: " + logPath,
         buttons: ["Cerrar"]

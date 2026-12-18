@@ -1,10 +1,10 @@
 {
   "id": "com.webosflux.xuptertv.fidelity",
   "version": "3.1.97",
-  "vendor": "webosflux",
+  "vendor": "IPTV Mazate",
   "type": "web",
   "main": "index.html",
-  "title": "Xuper Port webOS",
+  "title": "IPTV Mazate",
   "icon": "images/icon-xuper-cristiancodev.png",
   "largeIcon": "images/icon-large-xuper-cristiancodev.png",
   "resolution": "1280x720",

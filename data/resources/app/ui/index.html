@@ -5,7 +5,7 @@
 <!-- webOS 25 can expose a real 3840×2160 viewport.  Do not pin it to the
      1920px design canvas; app.js scales that canvas to the actual display. -->
 <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1, maximum-scale=1, user-scalable=no">
-<title>Super TV para Windows</title>
+<title>IPTV Mazate para Windows</title>
 <link rel="preconnect" href="https://lamovie.org" crossorigin>
 <link rel="dns-prefetch" href="https://lamovie.org">
 <link rel="preconnect" href="https://image.tmdb.org" crossorigin>
@@ -114,32 +114,32 @@ if (!Array.prototype.findIndex) {
           <radialGradient id="catGlow" cx="50%" cy="55%" r="48%">
             <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.32"/>
             <stop offset="55%" stop-color="#2563eb" stop-opacity="0.12"/>
-            <stop offset="100%" stop-color="#080c14" stop-opacity="0"/>
+            <stop offset="100%" stop-color="#02081f" stop-opacity="0"/>
           </radialGradient>
           <linearGradient id="lensBlue" x1="0" y1="0" x2="1" y2="1">
             <stop offset="0%" stop-color="#38bdf8"/>
             <stop offset="100%" stop-color="#0284c7"/>
           </linearGradient>
           <linearGradient id="lensRed" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0%" stop-color="#fb7185"/>
-            <stop offset="100%" stop-color="#e11d48"/>
+            <stop offset="0%" stop-color="#33ccff"/>
+            <stop offset="100%" stop-color="#0077ff"/>
           </linearGradient>
         </defs>
         <!-- Resplandor azul de cine detrás del gato -->
         <circle cx="210" cy="220" r="190" fill="url(#catGlow)"/>
         <!-- Sombra en el suelo -->
-        <ellipse cx="205" cy="366" rx="125" ry="16" fill="#030712" opacity="0.72"/>
+        <ellipse cx="205" cy="366" rx="125" ry="16" fill="#02081f" opacity="0.72"/>
 
         <!-- Cola animada -->
         <g class="cat-tail">
-          <path d="M292 332 C340 332 356 296 350 236 C346 206 364 188 352 174 C340 162 320 174 322 198 C324 236 322 292 284 300 Z" fill="#1b2226"/>
+          <path d="M292 332 C340 332 356 296 350 236 C346 206 364 188 352 174 C340 162 320 174 322 198 C324 236 322 292 284 300 Z" fill="#0a1a38"/>
         </g>
 
         <!-- Cuerpo del gato negro -->
-        <path d="M116 352 C102 314 106 238 134 202 L276 202 C304 238 308 314 294 352 C284 366 254 368 236 364 L174 364 C156 368 126 366 116 352 Z" fill="#1b2226"/>
+        <path d="M116 352 C102 314 106 238 134 202 L276 202 C304 238 308 314 294 352 C284 366 254 368 236 364 L174 364 C156 368 126 366 116 352 Z" fill="#0a1a38"/>
         <!-- Patitas inferiores -->
-        <ellipse cx="130" cy="350" rx="34" ry="18" fill="#151b1e"/>
-        <ellipse cx="256" cy="350" rx="36" ry="18" fill="#151b1e"/>
+        <ellipse cx="130" cy="350" rx="34" ry="18" fill="#071633"/>
+        <ellipse cx="256" cy="350" rx="36" ry="18" fill="#071633"/>
         <path d="M114 358 v-10 M126 360 v-11 M138 358 v-10" stroke="#475569" stroke-width="2.5" stroke-linecap="round"/>
         <path d="M240 358 v-10 M252 360 v-11 M264 358 v-10" stroke="#475569" stroke-width="2.5" stroke-linecap="round"/>
 
@@ -147,16 +147,16 @@ if (!Array.prototype.findIndex) {
         <g class="cat-head">
           <!-- Oreja izquierda -->
           <g class="cat-ear-l">
-            <path d="M122 128 L128 66 C130 56 142 54 150 62 L182 96 Z" fill="#1b2226"/>
+            <path d="M122 128 L128 66 C130 56 142 54 150 62 L182 96 Z" fill="#0a1a38"/>
             <path d="M134 114 L138 78 L166 102 Z" fill="#4b5563"/>
           </g>
           <!-- Oreja derecha -->
           <g class="cat-ear-r">
-            <path d="M288 128 L282 66 C280 56 268 54 260 62 L228 96 Z" fill="#1b2226"/>
+            <path d="M288 128 L282 66 C280 56 268 54 260 62 L228 96 Z" fill="#0a1a38"/>
             <path d="M276 114 L272 78 L244 102 Z" fill="#4b5563"/>
           </g>
           <!-- Cabeza -->
-          <ellipse cx="205" cy="150" rx="94" ry="74" fill="#1b2226"/>
+          <ellipse cx="205" cy="150" rx="94" ry="74" fill="#0a1a38"/>
           <!-- Bigotes -->
           <g stroke="#334155" stroke-width="3.5" stroke-linecap="round">
             <line x1="88" y1="146" x2="118" y2="150"/>
@@ -170,7 +170,7 @@ if (!Array.prototype.findIndex) {
           <g class="cat-mouth">
             <polygon points="200,152 210,152 205,158" fill="#f8fafc"/>
             <path d="M205 158 L205 170 M205 170 L198 177 M205 170 L212 177" stroke="#f8fafc" stroke-width="3" stroke-linecap="round" fill="none"/>
-            <ellipse class="cat-mouth-open" cx="205" cy="175" rx="7" ry="5" fill="#fb7185"/>
+            <ellipse class="cat-mouth-open" cx="205" cy="175" rx="7" ry="5" fill="#33ccff"/>
           </g>
           <!-- Lentes 3D (azul izquierda, rojo derecha) -->
           <g class="cat-glasses">
@@ -184,13 +184,13 @@ if (!Array.prototype.findIndex) {
 
         <!-- Palomitas en el balde -->
         <g class="cat-popcorn-pile">
-          <circle cx="144" cy="240" r="14" fill="#fffbeb"/>
-          <circle cx="164" cy="228" r="16" fill="#fef3c7"/>
+          <circle cx="144" cy="240" r="14" fill="#f0faff"/>
+          <circle cx="164" cy="228" r="16" fill="#e0f4ff"/>
           <circle cx="188" cy="222" r="17" fill="#ffffff"/>
-          <circle cx="212" cy="228" r="16" fill="#fffbeb"/>
-          <circle cx="232" cy="238" r="14" fill="#fef3c7"/>
+          <circle cx="212" cy="228" r="16" fill="#f0faff"/>
+          <circle cx="232" cy="238" r="14" fill="#e0f4ff"/>
           <circle cx="176" cy="212" r="13" fill="#ffffff"/>
-          <circle cx="202" cy="210" r="14" fill="#fef3c7"/>
+          <circle cx="202" cy="210" r="14" fill="#e0f4ff"/>
           <circle cx="152" cy="244" r="12" fill="#ffffff"/>
           <circle cx="222" cy="244" r="12" fill="#ffffff"/>
         </g>
@@ -198,36 +198,36 @@ if (!Array.prototype.findIndex) {
         <!-- Balde de palomitas rojo y blanco -->
         <g class="cat-bucket">
           <polygon points="126,246 248,246 232,360 142,360" fill="#f8fafc"/>
-          <polygon points="126,246 150,246 158,360 142,360" fill="#ef4444"/>
-          <polygon points="172,246 202,246 198,360 176,360" fill="#ef4444"/>
-          <polygon points="224,246 248,246 232,360 216,360" fill="#ef4444"/>
+          <polygon points="126,246 150,246 158,360 142,360" fill="#0090ff"/>
+          <polygon points="172,246 202,246 198,360 176,360" fill="#0090ff"/>
+          <polygon points="224,246 248,246 232,360 216,360" fill="#0090ff"/>
           <rect x="120" y="240" width="134" height="12" rx="6" fill="#e2e8f0"/>
         </g>
 
         <!-- Pata izquierda sujetando el balde -->
-        <path d="M104 256 C94 278 106 300 132 302 C146 303 154 294 150 282 C146 272 132 268 122 256 Z" fill="#151b1e"/>
+        <path d="M104 256 C94 278 106 300 132 302 C146 303 154 294 150 282 C146 272 132 268 122 256 Z" fill="#071633"/>
 
         <!-- Pata derecha animada llevando una palomita a la boca -->
         <g class="cat-eating-paw">
           <!-- Palomita en la patita -->
           <g class="cat-popcorn-bite">
             <circle cx="218" cy="272" r="9" fill="#ffffff"/>
-            <circle cx="226" cy="268" r="8" fill="#fef3c7"/>
-            <circle cx="222" cy="278" r="7" fill="#fffbeb"/>
+            <circle cx="226" cy="268" r="8" fill="#e0f4ff"/>
+            <circle cx="222" cy="278" r="7" fill="#f0faff"/>
           </g>
-          <path d="M276 266 C260 264 234 266 220 274 C210 280 212 296 226 298 C244 300 268 294 282 288 Z" fill="#151b1e"/>
+          <path d="M276 266 C260 264 234 266 220 274 C210 280 212 296 226 298 C244 300 268 294 282 288 Z" fill="#071633"/>
           <path d="M222 282 h10 M220 288 h10" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
         </g>
       </svg>
     </div>
-    <div class="welcome-logo"><img src="images/logo-mark.png" alt="Super TV"></div>
-    <div class="welcome-name">Super TV</div>
+    <div class="welcome-logo"><img src="images/logo-mark.png" alt="IPTV Mazate"></div>
+    <div class="welcome-name">IPTV Mazate</div>
     <div class="welcome-version">PC EDITION · v3.1.97</div>
     <div class="welcome-loading">
       <div class="welcome-loader-bar"><div class="welcome-loader-fill"></div></div>
       <img id="welcome-loading-img" alt="" src="assets/original/welcome/img_welcome_loading1.png" style="display:none">
     </div>
-    <div class="welcome-free">Super TV · Edición Windows</div>
+    <div class="welcome-free">IPTV Mazate · Edición Windows</div>
   </section>
 
   <!-- ============================================================
@@ -245,7 +245,7 @@ if (!Array.prototype.findIndex) {
     </div>
     <div class="home-sidebar-bg"></div>
     <div id="home-tabs" class="home-tabs"></div>
-    <div class="home-port-credit">Super TV <span>PC EDITION</span></div>
+    <div class="home-port-credit">IPTV Mazate <span>PC EDITION</span></div>
     <div id="home-notify" class="home-notify"></div>
   </section>
 
@@ -326,7 +326,7 @@ if (!Array.prototype.findIndex) {
       <div class="desktop-cast-panel">
         <div class="desktop-cast-heading">
           <div>
-            <div class="desktop-cast-kicker">XUPER TV 3.1.97 PC</div>
+            <div class="desktop-cast-kicker">IPTV MAZATE 3.1.97 PC</div>
             <div class="desktop-cast-title" id="desktop-cast-title">Transmitir a tu televisor</div>
             <div class="desktop-cast-subtitle">Busca dispositivos DLNA / UPnP en tu red local</div>
           </div>

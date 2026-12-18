@@ -214,7 +214,7 @@ class DesktopDlna {
     if (!device) throw new Error("El televisor ya no aparece en la lista. Busca dispositivos nuevamente.");
     const playback = args.playback || {};
     const sourceUrl = this.validateSource(playback.url);
-    if (!this.ffmpegPath) throw new Error("No se encontró FFmpeg. Reinstala Xuper TV PC para habilitar la transmisión DLNA.");
+    if (!this.ffmpegPath) throw new Error("No se encontró FFmpeg. Reinstala IPTV Mazate para habilitar la transmisión DLNA.");
     await this.stop(false);
     await this.ensureBridge();
 
@@ -224,7 +224,7 @@ class DesktopDlna {
     this.streams.set(streamId, {
       id: streamId,
       sourceUrl,
-      title: String(playback.title || "Xuper TV").slice(0, 160),
+      title: String(playback.title || "IPTV Mazate").slice(0, 160),
       isLive: !!playback.isLive,
       allowedClientIp: device.address || "",
       process: null,
@@ -238,7 +238,7 @@ class DesktopDlna {
       await this.soap(device, "SetAVTransportURI",
         "<InstanceID>0</InstanceID>" +
         "<CurrentURI>" + escapeXml(mediaUrl) + "</CurrentURI>" +
-        "<CurrentURIMetaData>" + escapeXml(this.didlMetadata(mediaUrl, playback.title || "Xuper TV")) + "</CurrentURIMetaData>"
+        "<CurrentURIMetaData>" + escapeXml(this.didlMetadata(mediaUrl, playback.title || "IPTV Mazate")) + "</CurrentURIMetaData>"
       );
       await this.soap(device, "Play", "<InstanceID>0</InstanceID><Speed>1</Speed>");
       this.log("DLNA cast", device.name, mediaUrl);
@@ -256,7 +256,7 @@ class DesktopDlna {
       'xmlns:dc="http://purl.org/dc/elements/1.1/" ' +
       'xmlns:upnp="urn:schemas-upnp-org:metadata-1-0/upnp/">' +
       '<item id="0" parentID="0" restricted="1">' +
-      '<dc:title>' + escapeXml(title || "Xuper TV") + '</dc:title>' +
+      '<dc:title>' + escapeXml(title || "IPTV Mazate") + '</dc:title>' +
       '<upnp:class>object.item.videoItem</upnp:class>' +
       '<res protocolInfo="http-get:*:video/mpeg:*">' + escapeXml(mediaUrl) + '</res>' +
       '</item></DIDL-Lite>';

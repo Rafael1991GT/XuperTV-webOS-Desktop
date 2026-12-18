@@ -86,7 +86,7 @@
       return;
     }
     if (!playerIsActive() || !playback()) {
-      setStatus("Primero inicia un canal, película o capítulo de Xuper TV.");
+      setStatus("Primero inicia un canal, película o capítulo de IPTV Mazate.");
       return;
     }
     overlay.classList.add("is-open");
@@ -96,7 +96,7 @@
   async function castTo(deviceId, deviceName) {
     var current = playback();
     if (!current) {
-      setStatus("No hay una reproducción activa de Xuper TV.");
+      setStatus("No hay una reproducción activa de IPTV Mazate.");
       return;
     }
     setBusy(true);
@@ -1276,7 +1276,7 @@
       for (var i = 0; i < u.length; i++) hash = ((hash << 5) - hash) + u.charCodeAt(i);
       var palettes = [
         ["#2563eb", "#1e3a8a"], ["#0891b2", "#164e63"], ["#059669", "#064e3b"],
-        ["#d97706", "#78350f"], ["#9333ea", "#4c1d95"], ["#e11d48", "#881337"]
+        ["#d97706", "#78350f"], ["#9333ea", "#4c1d95"], ["#0077ff", "#881337"]
       ];
       var pal = palettes[Math.abs(hash) % palettes.length];
       bg1 = pal[0]; bg2 = pal[1];
@@ -1611,7 +1611,7 @@
           window.__xuperStreamDuration = 0;
           window.__xuperDesktopPlayback = {
             url: streamUrl,
-            title: title || "XuperTV 3.1.96",
+            title: title || "IPTV Mazate",
             isLive: false,
             isHls: /\.m3u8/i.test(streamUrl) || !!res.isHls,
             duration: resolvedDuration || catalogDuration,
